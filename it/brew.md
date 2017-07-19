@@ -1,1 +1,0 @@
-<https://brew.sh/index_zh-cn.html>
